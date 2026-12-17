@@ -1,0 +1,40 @@
+.summary {
+  padding: 24px;
+}
+
+.summary > p {
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.stat-card {
+  padding: 16px;
+  border-radius: 14px;
+  background: #f6f7fc;
+}
+
+.stat-card dt {
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+.stat-card dd {
+  margin: 6px 0 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+@media (max-width: 700px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

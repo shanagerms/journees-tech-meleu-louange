@@ -1,0 +1,96 @@
+.site-footer {
+  padding: 36px 24px;
+  color: #fff;
+  background: #27264f;
+}
+
+.footer-inner {
+  display: flex;
+  width: min(1120px, 100%);
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin: 0 auto;
+}
+
+.site-footer .eyebrow {
+  color: #bcb8ff;
+}
+
+.site-footer h2 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+}
+
+.footer-location {
+  margin-bottom: 0;
+  color: #d3d2e6;
+  text-transform: lowercase;
+}
+
+.question-form {
+  width: min(440px, 100%);
+}
+
+.question-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.question-control {
+  display: flex;
+  gap: 8px;
+}
+
+.question-control input {
+  flex: 1;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  background: #fff;
+  font: inherit;
+}
+
+.question-control input:focus {
+  border-color: var(--purple);
+  outline: 3px solid rgb(91 82 214 / 16%);
+}
+
+.question-control button {
+  min-height: 46px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 10px;
+  color: #27264f;
+  background: #e5e3ff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.question-control button:hover {
+  background: #d3d0ff;
+}
+
+.site-footer .form-message {
+  margin-top: 10px;
+  color: #d3d2e6;
+}
+
+@media (max-width: 700px) {
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .question-form {
+    width: 100%;
+  }
+}

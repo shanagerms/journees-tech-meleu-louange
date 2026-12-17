@@ -1,0 +1,71 @@
+.activity-type,
+.day-label {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.activity-card {
+  padding: 20px;
+}
+
+.card-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.activity-type {
+  color: #5148c4;
+  background: #efeeff;
+}
+
+.day-label {
+  color: var(--muted);
+  background: #f2f4f8;
+}
+
+.activity-card h3 {
+  margin: 20px 0 8px;
+  font-size: 1.2rem;
+  letter-spacing: -0.025em;
+}
+
+.activity-time {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.capacity-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #eceef5;
+}
+
+.capacity-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--purple);
+}
+
+.capacity-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 420px) {
+  .capacity-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+}

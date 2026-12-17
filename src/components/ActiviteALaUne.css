@@ -1,0 +1,27 @@
+.featured {
+  margin-top: 28px;
+  padding: 24px;
+  color: #fff;
+  border: 0;
+  background: #27264f;
+}
+
+.featured .eyebrow {
+  color: #bcb8ff;
+}
+
+.featured h2 {
+  margin-bottom: 12px;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.featured-details,
+.featured-capacity {
+  margin-bottom: 0;
+  color: #d3d2e6;
+}
+
+.featured-capacity {
+  margin-top: 12px;
+  font-weight: 700;
+}
